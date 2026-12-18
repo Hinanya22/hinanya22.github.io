@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>仮面ライダーウィザード | ホーム</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+
+  <!-- ナビゲーション -->
+  <nav>
+    <a href="index.html">ホーム</a>
+    <a href="forms.html">フォーム一覧</a>
+    <a href="contact.html">お問い合わせ</a>
+  </nav>
+
+  <!-- メインビジュアル -->
+  <header class="main-visual">
+    <img src="images/wizard.jpg" alt="仮面ライダーウィザード" class="main-img">
+    <h1>仮面ライダーウィザード</h1>
+    <p>「さあ、ショータイムだ。」</p>
+  </header>
+<button class="wizard-btn" onclick="document.getElementById('bgm').play()">
+  BGMスタート!
+</button>
+
+<audio id="bgm" loop>
+  <source src="music/Life is SHOW TIME.mp3" type="audio/mpeg">
+</audio>
+
+  <!-- タブメニュー -->
+<div class="tabs">
+
+  <input type="radio" name="tab" id="tab-syuzinnkou" checked>
+  <label for="tab-syuzinnkou">主人公</label>
+
+  <input type="radio" name="tab" id="tab-story">
+  <label for="tab-story">あらすじ</label>
+
+  <input type="radio" name="tab" id="tab-ring">
+  <label for="tab-ring">魔法リング</label>
+
+  <input type="radio" name="tab" id="tab-weapon">
+  <label for="tab-weapon">武器</label>
+
+  <input type="radio" name="tab" id="tab-characters">
+  <label for="tab-characters">キャラ相関図</label>
+
+    <!-- 主人公 -->
+    <div class="content" id="content-syuzinnkou">
+        <h2>主人公：操真晴人</h2>
+  <label class="flip-wrapper">
+  <input type="checkbox" id="toggle">
+  <div class="flip-card">
+    <img src="images/haruto.jpg" class="front">
+    <img src="images/wizard.jpg" class="back" >
+  </div>
+</label>
+        <p>クリックで変身前/変身後の画像が切り替わります。</p>
+        <p>明るく前向きな青年。魔法使いの力を得て、仮面ライダーウィザードとして戦う。</p>
+    </div>
+
+  <!-- あらすじ -->
+  <div class="content" id="content-story">
+    <h2>あらすじ</h2>
+    <img src="images/story.jpg" width="300">
+    <p>人々の絶望から生まれる怪物ファントムを倒していく物語</p>
+  </div>
+
+  <!-- 魔法リング -->
+  <div class="content" id="content-ring">
+    <h2>魔法リング</h2>
+    <p>変身・魔法・必殺技の源となるリング。</p>
+    <img src="images/ring.jpg" width="200">
+  </div>
+
+  <!-- 武器 -->
+  <div class="content" id="content-weapon">
+    <h2>ウィザーソードガン</h2>
+    <section class="box">
+  <h2>ウィザーソードガン</h2>
+ <label class="flip-wrapper">
+  <input type="checkbox" id="toggle">
+  <div class="flip-card">
+    <img src="images/swordgun1.png" class="front">
+    <img src="images/swordgun2.png" class="back">
+  </div>
+</label>
+  <p>クリックするとモードチェンジ！</p>
+</section>
+
+  </div>
+
+  <!-- キャラ相関図 -->
+  <div class="content" id="content-characters">
+    <h2>キャラ相関図</h2>
+    <img src="images/characters.png" width="400">
+  </div>
+
+  <a href="https://www.kamen-rider-official.com/" target="_blank">
+    <button class="wizard-btn">仮面ライダー公式サイト</button>
+</a>
+
+</div>
+</body>
+</html>

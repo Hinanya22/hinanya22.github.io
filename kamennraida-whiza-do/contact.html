@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>仮面ライダーウィザード | お問い合わせ</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- ナビゲーション -->
+  <nav>
+    <a href="index.html">ホーム</a>
+    <a href="forms.html">フォーム一覧</a>
+    <a href="contact.html">お問い合わせ</a>
+  </nav>
+
+  <h1>お問い合わせ</h1>
+  <p>ウィザードに関する質問やメッセージを送ることができます。</p>
+
+  <!-- お問い合わせフォーム -->
+  <form class="contact-form">
+
+    <label>お名前：</label><br>
+    <input type="text" name="name" required><br><br>
+
+    <label>メールアドレス：</label><br>
+    <input type="email" name="email" required><br><br>
+
+    <label>好きなフォーム：</label><br>
+    <select name="form">
+      <option>フレイムスタイル</option>
+      <option>ウォータースタイル</option>
+      <option>ハリケーンスタイル</option>
+      <option>ランドスタイル</option>
+    </select><br><br>
+
+    <label>メッセージ：</label><br>
+    <textarea name="message" rows="5" cols="40" required></textarea><br><br>
+
+    <button type="submit">送信</button>
+  </form>
+
+</body>
+</html>
