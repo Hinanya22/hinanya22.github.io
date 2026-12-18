@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="cart">
+  🛒 <span id="cart-count">0</span>
+</div>
+
+  <script>
+    function 暗い() {
+       document.body.classList.toggle("dark-mode")
+    }
+  </script>
+  <button onclick="暗い()">🌕ダークモード</button>
+    <div class="section">
+       <img src="images/coffee-house.webp.jpg" alt="" width="300">
+       <div class="text">
+          <h2>Baristas</h2>
+         <p>Coffee House</p>
+         <p>No.5 , Lane Street</p>
+         <p>New York</p>
+         <p>025-(256)-8227</p>
+       </div>
+    </div>
+
+
+    <div class="tabs">
+
+    <input type="radio" name="tab" id="coffee" checked>
+    <label for="coffee">☕ コーヒー</label>
+
+    <input type="radio" name="tab" id="cake">
+    <label for="cake">🍰 ケーキ</label>
+
+    <input type="radio" name="tab" id="fruit">
+    <label for="fruit">🍓 果物</label>
+
+    <input type="radio" name="tab" id="juice">
+    <label for="juice">🥤 ジュース</label>
+
+    <input type="radio" name="tab" id="address">
+    <label for="address">🗺 住所</label>
+
+<div class="content" id="content-coffee">
+    
+      <h2>コーヒーメニュー</h2>
+      <ul>
+        <li>espresso <img src="images/espresso.png" width="80"></li>
+        <button onclick="addToCart()">追加</button>
+        <li>cuppucino <img src="images/cuppucino.png" width="80"></li>
+        <button onclick="addToCart()">追加</button>
+        <li>cafe mocha <img src="images/mocha.png" width="80"></li>
+        <button onclick="addToCart()">追加</button>
+      </ul>
+    </div>
+      
+    <div class="content" id="content-cake">
+      <h2>ケーキメニュー</h2>
+      <ul>
+        <li>チョコケーキ <img src="images/chocolate.png" width="80"></li>
+        <button onclick="addToCart()">追加</button>
+        <li>ストロベリーケーキ <img src="images/strawberry.png" width="80"></li>
+        <button onclick="addToCart()">追加</button>
+        <li>メロンケーキ <img src="images/melon.png" width="80"></li>
+        <button onclick="addToCart()">追加</button>
+      </ul>
+    </div>
+
+    <div class="content" id="content-fruit">
+      <h2>果物メニュー</h2>
+      <ul>
+        <li>イチゴサラダ <img src="images/strawberry_salad.png"width="80"></li>
+        <button onclick="addToCart()">追加</button>
+        <li>マンゴーサラダ <img src="images/mango.png" width="80"></li>
+        <button onclick="addToCart()">追加</button>
+        <li>ブドウのアイスクリーム <img src="images/grapes.png"width="80"></li>
+        <button onclick="addToCart()">追加</button>
+      </ul>
+    </div>
+
+    <div class="content" id="content-juice">
+      <h2>ジュースメニュー</h2>
+      <img src="images/juice.png" width="300">
+      <button onclick="addToCart()">追加</button>
+    </div>
+
+    <div class="content" id="content-address">
+      <h2>住所</h2>
+      <p>New York, Lane Street No.5<br>025-(256)-8225</p>
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3147.787096325193!2d139.05958631744383!3d37.91203880000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x5ff4c99ae88a6b01%3A0x3b1d928b98b9a3ea!2z5paw5r2f6aeF!5e0!3m2!1sja!2sjp!4v1778575862327!5m2!1sja!2sjp" width="300" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </div>
+
+  <footer>
+  <p>coffee house - baristas</p>
+  <p>東京 2-1-1 中央区</p>
+  <p>📞025-(256)-8225</p>
+  <p>&#xa9; 2023 Coffee House. All rights reserved.</p>
+  </footer>
+<script>
+  function 暗い() {
+     document.body.classList.toggle("dark-mode")
+       }
+
+  let cartCount = 0;
+
+  function addToCart() {
+    cartCount++;
+
+    document.getElementById("cart-count").textContent = cartCount;
+  }
+</script>
+
+
+</body>
+</html>
