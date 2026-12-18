@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="新潟の郷土料理をめぐる。受け継がれてきた五つの味と食文化を紹介します。">
+  <title>NIIGATA TABLE | 新潟の郷土料理</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="paper-grain" aria-hidden="true"></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand magnetic" href="#top" aria-label="NIIGATA TABLE トップ">
+      <span class="brand-mark">N.</span>
+      <span class="brand-name">NIIGATA <b>TABLE</b><small>THE TASTE OF TRADITION</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="メニューを開く" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+    <nav class="main-nav">
+      <a href="#about">ABOUT</a>
+      <a href="#foods">LOCAL FOOD</a>
+      <a href="#message">STORY</a>
+      <a class="nav-cta magnetic" href="#foods">五つの味を見る <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow reveal"><span></span> DISCOVER THE FOOD CULTURE OF NIIGATA</p>
+        <h1 class="hero-title reveal">新潟の味に、<br><em>出会う。</em></h1>
+        <p class="hero-lead reveal">雪国の風土が育て、暮らしの中で受け継がれてきた<br class="desktop-only">新潟ならではの食文化を、五つの料理から。</p>
+        <a class="gold-link magnetic reveal" href="#foods"><span>五つの郷土料理をめぐる</span><b>↓</b></a>
+        <div class="hero-index"><span>01</span><i></i><span>05</span><small>NIIGATA FOOD COLLECTION</small></div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-image-wrap">
+          <img src="6.jpg" alt="食卓に並ぶ和食料理" class="hero-image">
+          <div class="hero-image-shade"></div>
+          <div class="vertical-note">A JOURNEY THROUGH LOCAL FLAVORS</div>
+          <div class="hero-stamp">NIIGATA<br><b>新潟</b></div>
+        </div>
+        <div class="hero-caption"><span>ROOTED IN THE LAND.</span><span>SHARED AT THE TABLE.</span></div>
+      </div>
+      <div class="hero-side-label">JAPAN / 37°N 138°E</div>
+    </section>
+
+    <section class="intro section-pad" id="about">
+      <div class="section-kicker reveal"><span>01</span> / ABOUT NIIGATA FOOD</div>
+      <div class="intro-grid">
+        <h2 class="reveal">土地の恵みが、<br>ひと皿になる。</h2>
+        <div class="intro-text reveal">
+          <p>豊かな水、米どころの大地、そして雪深い冬。新潟の食は、この土地の自然や人々の知恵とともに育まれてきました。</p>
+          <p>地域に根づく味わいには、作り手の工夫や家族の記憶が息づいています。いつもの食卓にも、旅の思い出にもなる新潟の味を紹介します。</p>
+          <span class="intro-rule"></span>
+          <small>GOOD FOOD, GOOD STORIES. — NIIGATA</small>
+        </div>
+      </div>
+    </section>
+
+    <section class="foods-section section-pad" id="foods">
+      <div class="foods-heading">
+        <div>
+          <div class="section-kicker reveal"><span>02</span> / LOCAL FOOD COLLECTION</div>
+          <h2 class="reveal">新潟を味わう、<em>五つの料理。</em></h2>
+        </div>
+        <p class="foods-aside reveal">FIVE DISHES<br>ONE FOOD CULTURE</p>
+      </div>
+
+      <div class="food-grid">
+        <article class="food-card reveal" data-number="01">
+          <div class="food-link">
+            <div class="food-photo">
+              <img src="1.jpg" alt="香ばしく揚がった鶏のから揚げ" loading="lazy">
+              <span class="photo-tag">NIIGATA CLASSIC</span><button class="photo-arrow food-detail-toggle" type="button" aria-label="半羽から揚げの紹介文を表示" aria-expanded="false" aria-controls="food-detail-01">↗</button>
+              <div class="food-detail" id="food-detail-01" hidden><p>鶏の半身を豪快に揚げた、新潟で親しまれるから揚げ。カレー風味のスパイスが香る衣と、ジューシーな鶏肉を骨まわりまで楽しめます。</p></div>
+            </div>
+            <div class="food-info"><div><span class="food-number">01 / FRIED CHICKEN</span><h3>ひなどり金子の<br>半羽から揚げ</h3></div><p>豪快に味わう、<br>香ばしいごちそう。</p></div>
+          </div>
+        </article>
+
+        <article class="food-card reveal" data-number="02">
+          <div class="food-link">
+            <div class="food-photo">
+              <img src="2.jpeg" alt="日本そば" loading="lazy">
+              <span class="photo-tag">LOCAL NOODLES</span><button class="photo-arrow food-detail-toggle" type="button" aria-label="へぎそばの紹介文を表示" aria-expanded="false" aria-controls="food-detail-02">↗</button>
+              <div class="food-detail" id="food-detail-02" hidden><p>魚沼地方発祥とされるそばで、つなぎに布海苔を使うのが特徴です。「へぎ」と呼ばれる器に一口ずつ美しく盛り付け、独特のなめらかな喉ごしを味わいます。</p></div>
+            </div>
+            <div class="food-info"><div><span class="food-number">02 / HEGI SOBA</span><h3>へぎそば</h3></div><p>つるりとした喉ごし、<br>布海苔がつなぐ伝統。</p></div>
+          </div>
+        </article>
+
+        <article class="food-card reveal" data-number="03">
+          <div class="food-link">
+            <div class="food-photo">
+              <img src="3.jpg" alt="丼料理" loading="lazy">
+              <span class="photo-tag">CITY FAVORITE</span><button class="photo-arrow food-detail-toggle" type="button" aria-label="たれカツ丼の紹介文を表示" aria-expanded="false" aria-controls="food-detail-03">↗</button>
+              <div class="food-detail" id="food-detail-03" hidden><p>薄めの豚肉を揚げ、甘辛い醤油だれにくぐらせてご飯にのせた、新潟市で親しまれる丼です。卵でとじず、揚げたてのカツとたれの風味をシンプルに楽しみます。</p></div>
+            </div>
+            <div class="food-info"><div><span class="food-number">03 / TARE KATSU DON</span><h3>たれカツ丼</h3></div><p>甘辛い醤油ダレが決め手。<br>新潟の定番丼。</p></div>
+          </div>
+        </article>
+
+        <article class="food-card reveal" data-number="04">
+          <div class="food-link">
+            <div class="food-photo">
+              <img src="4.jpg" alt="和菓子" loading="lazy">
+              <span class="photo-tag">SWEET TRADITION</span><button class="photo-arrow food-detail-toggle" type="button" aria-label="笹団子の紹介文を表示" aria-expanded="false" aria-controls="food-detail-04">↗</button>
+              <div class="food-detail" id="food-detail-04" hidden><p>よもぎを練り込んだ餅であんを包み、笹の葉でくるんで蒸した新潟の郷土菓子です。笹の爽やかな香りとよもぎの風味が広がり、お茶うけにも親しまれています。</p></div>
+            </div>
+            <div class="food-info"><div><span class="food-number">04 / SASA DANGO</span><h3>笹団子</h3></div><p>笹の香りに包まれた、<br>よもぎ香る郷土菓子。</p></div>
+          </div>
+        </article>
+
+        <article class="food-card food-card-noppe reveal" data-number="05">
+          <div class="food-link">
+            <div class="food-photo">
+              <img src="5.jpg" alt="具だくさんの和食の煮物" loading="lazy">
+              <span class="photo-tag">HOME COOKING</span><button class="photo-arrow food-detail-toggle" type="button" aria-label="のっぺの紹介文を表示" aria-expanded="false" aria-controls="food-detail-05">↗</button>
+              <div class="food-detail" id="food-detail-05" hidden><p>里芋を中心に、にんじんやれんこん、きのこなどを煮込む新潟の家庭料理です。具材や味付けは地域や家庭によってさまざま。祝い事や正月にも食卓に並びます。</p></div>
+            </div>
+            <div class="food-info"><div><span class="food-number">05 / NOPPE</span><h3>のっぺ</h3></div><p>里芋や季節の具材を煮込んだ、<br>心まであたたまる新潟の家庭の味。</p></div>
+          </div>
+          <a class="noppe-guide-link magnetic" href="noppe-guide.html" aria-label="五つの郷土料理の詳しい情報を見る">
+            <span class="noppe-guide-kicker">RECIPE &amp; WHERE TO BUY</span>
+            <strong>郷土料理の情報を<br>まとめて見る</strong>
+            <span class="noppe-guide-copy">作り方・お店・販売場所を五品まとめて紹介</span>
+            <span class="noppe-guide-arrow" aria-hidden="true">↗</span>
+          </a>
+        </article>
+      </div>
+      <p class="image-note">※ 写真はイメージです。実際の料理写真に差し替えてご利用ください。</p>
+    </section>
+
+    <section class="quote-section" id="message">
+      <div class="quote-pattern"></div>
+      <div class="quote-content reveal">
+        <span class="quote-mark">“</span>
+        <p>おいしい記憶は、<br>土地の記憶。</p>
+        <span class="quote-en">TASTE THE LAND, FEEL THE STORY.</span>
+        <span class="quote-line"></span>
+        <small>NIIGATA TABLE — FOOD CULTURE JOURNAL</small>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-brand" href="#top">NIIGATA <b>TABLE</b></a>
+    <span>THE TASTE OF TRADITION</span>
+    <a href="#top" class="back-top">BACK TO TOP ↑</a>
+    <small>© 2026 NIIGATA TABLE. CONCEPT WEBSITE.</small>
+  </footer>
+</body>
+</html>
